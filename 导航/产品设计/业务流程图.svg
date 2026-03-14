@@ -1,0 +1,97 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980">
+  <defs>
+    <style>
+      .bg { fill: #f4f7fb; }
+      .title { font: 700 28px 'Microsoft YaHei', sans-serif; fill: #17324d; }
+      .subtitle { font: 500 16px 'Microsoft YaHei', sans-serif; fill: #47627d; }
+      .box { fill: #ffffff; stroke: #305d7a; stroke-width: 2; rx: 18; ry: 18; }
+      .decision { fill: #fffaf0; stroke: #a86f00; stroke-width: 2; }
+      .warn { fill: #fff1f1; stroke: #b43b3b; stroke-width: 2; rx: 18; ry: 18; }
+      .text { font: 600 18px 'Microsoft YaHei', sans-serif; fill: #17324d; text-anchor: middle; dominant-baseline: middle; }
+      .small { font: 500 15px 'Microsoft YaHei', sans-serif; fill: #17324d; text-anchor: middle; dominant-baseline: middle; }
+      .label { font: 600 14px 'Microsoft YaHei', sans-serif; fill: #7a4f00; }
+      .line { stroke: #31556f; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .line-warn { stroke: #b43b3b; stroke-width: 3; fill: none; marker-end: url(#arrowRed); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#31556f"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b43b3b"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="980"/>
+  <text class="title" x="70" y="60">鑴戝奖鍍忓潗鏍囬厤鍑嗕笌 AR 瀵艰埅杞欢涓氬姟娴佺▼鍥?/text>
+  <text class="subtitle" x="70" y="94">涓绘帶宸ヤ綔绔欎綔涓虹粺涓€鍧愭爣鍩哄噯锛岃鐩栧奖鍍忓鍏ャ€侀厤鍑嗐€佽澶囪仈璋冦€佸疄鏃跺鑸€佹棩蹇楀洖婧叏閾捐矾</text>
+
+  <rect class="box" x="80" y="150" width="220" height="90"/>
+  <text class="text" x="190" y="195">1. 鏂板缓鐥呬緥</text>
+
+  <rect class="box" x="380" y="150" width="240" height="90"/>
+  <text class="text" x="500" y="185">2. 瀵煎叆 MRI / Slicer 鍦烘櫙</text>
+  <text class="small" x="500" y="213">寤虹珛 RAS 褰卞儚绌洪棿</text>
+
+  <rect class="box" x="700" y="150" width="220" height="90"/>
+  <text class="text" x="810" y="185">3. 瀵煎叆鎴栬鍒?MNI 鐩爣</text>
+  <text class="small" x="810" y="213">闈剁偣绠＄悊</text>
+
+  <rect class="box" x="1000" y="150" width="250" height="90"/>
+  <text class="text" x="1125" y="185">4. MNI 鏄犲皠鍒颁釜浣撳奖鍍?/text>
+  <text class="small" x="1125" y="213">鐢熸垚涓綋钀界偣</text>
+
+  <rect class="box" x="1330" y="150" width="200" height="90"/>
+  <text class="text" x="1430" y="195">5. 缁撴灉澶嶆牳</text>
+
+  <rect class="box" x="260" y="350" width="260" height="100"/>
+  <text class="text" x="390" y="387">6. 褰卞儚鍒扮湡瀹炵┖闂撮厤鍑?/text>
+  <text class="small" x="390" y="418">閰嶅噯鐐归噰闆?/ 璁＄畻鐭╅樀</text>
+
+  <rect class="box" x="620" y="350" width="280" height="100"/>
+  <text class="text" x="760" y="387">7. 杩炴帴杩借釜鍣?/ TMS / 澶存樉</text>
+  <text class="small" x="760" y="418">璁惧涓婄嚎涓庢椂闂村悓姝?/text>
+
+  <rect class="box" x="1000" y="350" width="260" height="100"/>
+  <text class="text" x="1130" y="387">8. 璁惧鏍囧畾涓庣┖闂存牎姝?/text>
+  <text class="small" x="1130" y="418">缁熶竴鍒板伐浣滅珯涓栫晫鍧愭爣</text>
+
+  <polygon class="decision" points="810,520 930,610 810,700 690,610"/>
+  <text class="text" x="810" y="592">9. 璐ㄩ噺妫€鏌?/text>
+  <text class="small" x="810" y="624">璇樊/棰戠巼/鏃跺欢</text>
+
+  <rect class="box" x="1110" y="560" width="250" height="100"/>
+  <text class="text" x="1235" y="597">10. 杩涘叆瀹炴椂瀵艰埅</text>
+  <text class="small" x="1235" y="628">鍔ㄦ€佸亸宸樉绀轰笌琛ュ伩</text>
+
+  <rect class="box" x="1110" y="760" width="250" height="100"/>
+  <text class="text" x="1235" y="797">11. 璁板綍鏃ュ織涓庤建杩?/text>
+  <text class="small" x="1235" y="828">缁撴瀯鍖栧鍑?/text>
+
+  <rect class="warn" x="530" y="760" width="270" height="100"/>
+  <text class="text" x="665" y="797">寮傚父鏆傚仠涓庢姤璀?/text>
+  <text class="small" x="665" y="828">璺熻釜涓柇 / 瓒呴槇鍊?/ 婕傜Щ</text>
+
+  <rect class="box" x="80" y="760" width="300" height="100"/>
+  <text class="text" x="230" y="797">12. 瀵煎嚭楠屾敹鎶ュ憡涓庣粨鏋?/text>
+  <text class="small" x="230" y="828">璇樊鎶ュ憡 / 鏃ュ織 / 鐭╅樀</text>
+
+  <path class="line" d="M300 195 H380"/>
+  <path class="line" d="M620 195 H700"/>
+  <path class="line" d="M920 195 H1000"/>
+  <path class="line" d="M1250 195 H1330"/>
+  <path class="line" d="M1430 240 V300 H390 V350"/>
+  <path class="line" d="M520 400 H620"/>
+  <path class="line" d="M900 400 H1000"/>
+  <path class="line" d="M1130 450 V500 H900"/>
+  <path class="line" d="M930 610 H1110"/>
+  <path class="line" d="M1235 660 V760"/>
+  <path class="line" d="M1110 810 H800"/>
+  <path class="line" d="M530 810 H380"/>
+  <path class="line" d="M665 760 V700 H810"/>
+  <path class="line" d="M690 610 H390 V450"/>
+  <path class="line-warn" d="M1235 560 V520 H970"/>
+
+  <text class="label" x="965" y="548">閫氳繃</text>
+  <text class="label" x="980" y="680">涓嶉€氳繃</text>
+  <text class="label" x="690" y="742">杩愯涓紓甯?/text>
+</svg>

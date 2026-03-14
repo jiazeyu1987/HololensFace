@@ -1,0 +1,153 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1280" viewBox="0 0 1800 1280">
+  <defs>
+    <style>
+      .bg { fill: #eef3f8; }
+      .panel { fill: #ffffff; stroke: #2f536c; stroke-width: 2; rx: 18; ry: 18; }
+      .dark { fill: #17324d; stroke: #17324d; stroke-width: 1; rx: 14; ry: 14; }
+      .soft { fill: #f8fbfd; stroke: #98afc0; stroke-width: 1.5; rx: 12; ry: 12; }
+      .accent { fill: #d9f3ee; stroke: #25907c; stroke-width: 1.5; rx: 12; ry: 12; }
+      .warn { fill: #fff3e8; stroke: #c9791e; stroke-width: 1.5; rx: 12; ry: 12; }
+      .danger { fill: #fdecec; stroke: #b84545; stroke-width: 1.5; rx: 12; ry: 12; }
+      .title { font: 700 28px 'Microsoft YaHei', sans-serif; fill: #17324d; }
+      .h1 { font: 700 22px 'Microsoft YaHei', sans-serif; fill: #17324d; }
+      .h2 { font: 700 18px 'Microsoft YaHei', sans-serif; fill: #17324d; }
+      .text { font: 500 15px 'Microsoft YaHei', sans-serif; fill: #314f67; }
+      .white { font: 600 14px 'Microsoft YaHei', sans-serif; fill: #ffffff; }
+      .mono { font: 600 14px Consolas, monospace; fill: #17324d; }
+      .center { text-anchor: middle; dominant-baseline: middle; }
+      .line { stroke: #87a2b6; stroke-width: 2; fill: none; }
+      .dot { fill: #2db39a; }
+      .alert { fill: #d44c4c; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1800" height="1280"/>
+  <text class="title" x="60" y="60">鍩虹 UI 绾挎鍥?/text>
+  <text class="text" x="60" y="92">寤鸿閲囩敤鈥滀笁灞傜粨鏋勨€濓細鐥呬緥鍏ュ彛銆佺梾渚嬪伐浣滃彴銆佸疄鏃跺鑸帶鍒跺彴</text>
+
+  <rect class="panel" x="40" y="130" width="520" height="470"/>
+  <text class="h1" x="70" y="175">A. 棣栭〉 / 鐥呬緥鍒楄〃</text>
+  <rect class="dark" x="70" y="200" width="460" height="54"/>
+  <text class="white" x="92" y="233">Logo   鑴戝奖鍍忓潗鏍囬厤鍑嗕笌 AR 瀵艰埅绯荤粺</text>
+  <rect class="accent" x="70" y="275" width="145" height="52"/>
+  <text class="h2 center" x="142" y="301">鏂板缓鐥呬緥</text>
+  <rect class="soft" x="230" y="275" width="145" height="52"/>
+  <text class="h2 center" x="302" y="301">瀵煎叆鐥呬緥</text>
+  <rect class="soft" x="390" y="275" width="140" height="52"/>
+  <text class="h2 center" x="460" y="301">绯荤粺璁剧疆</text>
+  <rect class="soft" x="70" y="350" width="300" height="220"/>
+  <text class="h2" x="90" y="382">鏈€杩戠梾渚?/text>
+  <rect class="accent" x="90" y="400" width="260" height="42"/>
+  <text class="text" x="106" y="426">鐥呬緥 A    宸插畬鎴愭牎鍑?   2026-03-14</text>
+  <rect class="soft" x="90" y="450" width="260" height="42"/>
+  <text class="text" x="106" y="476">鐥呬緥 B    寰呰澶囪仈璋?   2026-03-12</text>
+  <rect class="soft" x="90" y="500" width="260" height="42"/>
+  <text class="text" x="106" y="526">鐥呬緥 C    浠呭奖鍍忓鍏?   2026-03-10</text>
+  <rect class="soft" x="390" y="350" width="140" height="95"/>
+  <text class="h2" x="408" y="382">璁惧鐘舵€?/text>
+  <circle class="dot" cx="420" cy="410" r="6"/>
+  <text class="text" x="435" y="415">杩借釜鍣ㄥ湪绾?/text>
+  <circle class="dot" cx="420" cy="435" r="6"/>
+  <text class="text" x="435" y="440">澶存樉鍦ㄧ嚎</text>
+  <rect class="warn" x="390" y="465" width="140" height="105"/>
+  <text class="h2" x="408" y="497">鏈€杩戞牎鍑?/text>
+  <text class="mono" x="408" y="528">TRE 2.8 mm</text>
+  <text class="mono" x="408" y="552">Delay 112 ms</text>
+
+  <rect class="panel" x="600" y="130" width="1160" height="470"/>
+  <text class="h1" x="630" y="175">B. 鐥呬緥宸ヤ綔鍙?/ 閰嶅噯宸ヤ綔鍖?/text>
+  <rect class="dark" x="630" y="200" width="1100" height="54"/>
+  <text class="white" x="652" y="233">鐥呬緥 A / 鍙楄瘯鑰?001 / 褰撳墠闃舵: 閰嶅噯涓庢牎鍑?/text>
+  <rect class="soft" x="630" y="275" width="200" height="295"/>
+  <text class="h2" x="650" y="307">姝ラ瀵艰埅</text>
+  <rect class="accent" x="650" y="325" width="160" height="40"/>
+  <text class="text" x="668" y="350">1 褰卞儚瀵煎叆</text>
+  <rect class="accent" x="650" y="375" width="160" height="40"/>
+  <text class="text" x="668" y="400">2 MNI 鐩爣瑙勫垝</text>
+  <rect class="accent" x="650" y="425" width="160" height="40"/>
+  <text class="text" x="668" y="450">3 绌洪棿閰嶅噯</text>
+  <rect class="soft" x="650" y="475" width="160" height="40"/>
+  <text class="text" x="668" y="500">4 璁惧鑱旇皟</text>
+  <rect class="soft" x="650" y="525" width="160" height="40"/>
+  <text class="text" x="668" y="550">5 杩涘叆瀵艰埅</text>
+  <rect class="soft" x="850" y="275" width="520" height="295"/>
+  <text class="h2" x="870" y="307">涓夎鍥?/ 涓夌淮瑙嗗浘</text>
+  <rect class="soft" x="875" y="325" width="150" height="105"/>
+  <text class="text center" x="950" y="377">Axial</text>
+  <rect class="soft" x="1035" y="325" width="150" height="105"/>
+  <text class="text center" x="1110" y="377">Coronal</text>
+  <rect class="soft" x="1195" y="325" width="150" height="105"/>
+  <text class="text center" x="1270" y="377">Sagittal</text>
+  <rect class="dark" x="875" y="445" width="470" height="105"/>
+  <circle cx="1110" cy="498" r="34" fill="none" stroke="#7cd0be" stroke-width="2"/>
+  <circle cx="1110" cy="498" r="5" fill="#7cd0be"/>
+  <text class="white center" x="1110" y="530">3D Brain View</text>
+  <rect class="soft" x="1390" y="275" width="340" height="295"/>
+  <text class="h2" x="1410" y="307">鐩爣涓庣煩闃甸潰鏉?/text>
+  <rect class="accent" x="1410" y="325" width="300" height="54"/>
+  <text class="text" x="1428" y="347">Target MNI: (-38, 44, 26)</text>
+  <text class="text" x="1428" y="367">涓綋 RAS: (112.3, 96.1, 74.8)</text>
+  <rect class="soft" x="1410" y="395" width="300" height="110"/>
+  <text class="mono" x="1428" y="420">T_mni_to_ras</text>
+  <text class="mono" x="1428" y="445">[ 1.00  0.01 -0.02  4.23 ]</text>
+  <text class="mono" x="1428" y="468">[ 0.00  0.99  0.05 -2.17 ]</text>
+  <text class="mono" x="1428" y="491">[ 0.01 -0.03  1.01  1.84 ]</text>
+  <rect class="warn" x="1410" y="520" width="145" height="30"/>
+  <text class="text center" x="1482" y="540">鎷熷悎璇樊 2.9 mm</text>
+  <rect class="accent" x="1565" y="520" width="145" height="30"/>
+  <text class="text center" x="1637" y="540">鍙繘鍏ヨ仈璋?/text>
+
+  <rect class="panel" x="40" y="650" width="1720" height="560"/>
+  <text class="h1" x="70" y="695">C. 瀹炴椂瀵艰埅鎺у埗鍙?/text>
+  <rect class="dark" x="70" y="720" width="1660" height="58"/>
+  <text class="white" x="92" y="755">瀵艰埅浼氳瘽: Case-A / 鐩爣鐐?#03 / Tracking 20Hz / Delay P95 128ms / Status NORMAL</text>
+  <rect class="soft" x="70" y="805" width="230" height="360"/>
+  <text class="h2" x="90" y="837">宸︿晶鎺у埗鍖?/text>
+  <rect class="accent" x="90" y="860" width="190" height="40"/>
+  <text class="text center" x="185" y="885">寮€濮嬭褰?/text>
+  <rect class="soft" x="90" y="910" width="190" height="40"/>
+  <text class="text center" x="185" y="935">鍒囨崲鐩爣鐐?/text>
+  <rect class="soft" x="90" y="960" width="190" height="40"/>
+  <text class="text center" x="185" y="985">閲嶆柊鏍″噯</text>
+  <rect class="danger" x="90" y="1010" width="190" height="52"/>
+  <text class="h2 center" x="185" y="1036">鏆傚仠杈撳嚭</text>
+  <rect class="soft" x="90" y="1080" width="190" height="65"/>
+  <text class="text" x="108" y="1105">鑱旈攣鐘舵€?/text>
+  <text class="mono" x="108" y="1133">Tracking OK</text>
+
+  <rect class="dark" x="330" y="805" width="760" height="360"/>
+  <text class="white" x="355" y="835">涓夌淮瀵艰埅瑙嗗浘</text>
+  <ellipse cx="710" cy="995" rx="180" ry="120" fill="none" stroke="#7cd0be" stroke-width="2"/>
+  <circle cx="770" cy="970" r="9" fill="#7cd0be"/>
+  <line class="line" x1="770" y1="970" x2="885" y2="915"/>
+  <circle cx="900" cy="908" r="10" fill="#ffb34d"/>
+  <text class="white" x="812" y="905">TMS 鏈濆悜</text>
+  <text class="white" x="750" y="1130">鑴戞ā鍨?+ 褰撳墠鐩爣 + 璁惧濮挎€?/text>
+
+  <rect class="soft" x="1120" y="805" width="280" height="170"/>
+  <text class="h2" x="1140" y="837">鐩爣鍋忓樊</text>
+  <text class="mono" x="1140" y="875">浣嶇疆璇樊: 2.6 mm</text>
+  <text class="mono" x="1140" y="905">瑙掑害璇樊: 3.1 deg</text>
+  <text class="mono" x="1140" y="935">澶村姩琛ュ伩: ON</text>
+  <rect class="accent" x="1140" y="948" width="240" height="14"/>
+  <rect class="soft" x="1120" y="995" width="280" height="170"/>
+  <text class="h2" x="1140" y="1027">杩借釜璐ㄩ噺</text>
+  <text class="mono" x="1140" y="1065">棰戠巼: 22.4 Hz</text>
+  <text class="mono" x="1140" y="1095">P95 鏃跺欢: 128 ms</text>
+  <text class="mono" x="1140" y="1125">涓㈠寘鐜? 0.8 %</text>
+  <rect class="accent" x="1140" y="1138" width="170" height="12"/>
+  <rect class="warn" x="1430" y="805" width="300" height="170"/>
+  <text class="h2" x="1450" y="837">鎶ヨ涓庢彁绀?/text>
+  <circle class="alert" cx="1455" cy="875" r="6"/>
+  <text class="text" x="1470" y="880">鍋忓樊鎺ヨ繎闃堝€兼椂楂樹寒鎻愰啋</text>
+  <circle class="dot" cx="1455" cy="910" r="6"/>
+  <text class="text" x="1470" y="915">杩借釜鐘舵€佹甯?/text>
+  <circle class="dot" cx="1455" cy="945" r="6"/>
+  <text class="text" x="1470" y="950">澶存樉鏄剧ず鍚屾姝ｅ父</text>
+  <rect class="soft" x="1430" y="995" width="300" height="170"/>
+  <text class="h2" x="1450" y="1027">浜嬩欢鏃ュ織</text>
+  <text class="mono" x="1450" y="1060">10:21:03  Target #03 loaded</text>
+  <text class="mono" x="1450" y="1090">10:21:05  Tracking stable</text>
+  <text class="mono" x="1450" y="1120">10:21:12  Position delta 2.6</text>
+
+</svg>
