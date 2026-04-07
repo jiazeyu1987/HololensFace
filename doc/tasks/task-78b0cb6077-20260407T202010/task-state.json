@@ -1,0 +1,132 @@
+{
+  "schema_version": 2,
+  "task_id": "task-78b0cb6077-20260407T202010",
+  "mode": "full",
+  "status": "completed",
+  "current_phase": null,
+  "phase_statuses": [
+    {
+      "phase_id": "P1",
+      "title": "公开来源搜集与核验矩阵建立",
+      "status": "completed",
+      "objective": "识别公开可追溯的战场心理救援相关装备/系统，整理最小可交付的条目池，并给出出处级别与核验规则。",
+      "owned_paths": [
+        "`D:\\ProjectPackage\\Dr.Ma\\doc\\战场心理救援装备资料整理.md`"
+      ],
+      "dependencies": [
+        "公网检索可用；至少能拿到官方页面、官方文章、研究机构页面或 PMC/期刊摘要级来源。"
+      ],
+      "deliverables": [
+        "条目清单、来源编号、出处核验矩阵、成熟度与适用阶段标签。"
+      ],
+      "evidence_expectation": "[战场心理救援装备资料整理.md](D:\\ProjectPackage\\Dr.Ma\\doc\\战场心理救援装备资料整理.md) 中的“装备清单总表”“分项资料”“来源核验矩阵”。",
+      "acceptance_criteria": [
+        {
+          "ac_id": "P1-AC1",
+          "text": "研究文档中至少列出 6 个公开可识别的装备/系统/数字工具，且覆盖至少 3 个不同环节或类别。",
+          "status": "completed",
+          "evidence": [
+            "execution-log.md#phase-p1",
+            "test-report.md#final-verdict"
+          ]
+        },
+        {
+          "ac_id": "P1-AC2",
+          "text": "每个条目都包含出处信息，至少写明标题、发布机构或作者、URL、访问日期。",
+          "status": "completed",
+          "evidence": [
+            "execution-log.md#phase-p1",
+            "test-report.md#final-verdict"
+          ]
+        },
+        {
+          "ac_id": "P1-AC3",
+          "text": "每个条目都包含出处核验说明，至少说明来源级别、是否有辅助交叉来源、以及剩余不确定性。",
+          "status": "completed",
+          "evidence": [
+            "execution-log.md#phase-p1",
+            "test-report.md#final-verdict"
+          ]
+        }
+      ],
+      "evidence": [
+        "execution-log.md#phase-p1"
+      ],
+      "notes": "- 已完成公开来源搜集、条目筛选和来源核验矩阵。",
+      "last_reviewed_at": "2026-04-07T20:39:01"
+    },
+    {
+      "phase_id": "P2",
+      "title": "正式研究文档成稿与交付验证",
+      "status": "completed",
+      "objective": "把条目池整理为结构化中文文档，并完成本地可读性、引用完整性和状态标签一致性的验证。",
+      "owned_paths": [
+        "`D:\\ProjectPackage\\Dr.Ma\\doc\\战场心理救援装备资料整理.md`"
+      ],
+      "dependencies": [
+        "P1 完成；条目与核验矩阵稳定。"
+      ],
+      "deliverables": [
+        "完整研究文档、执行记录、测试记录、完成态任务状态。"
+      ],
+      "evidence_expectation": "本地文件存在性检查、标题结构检查、条目数量检查、出处字段抽查、测试报告。",
+      "acceptance_criteria": [
+        {
+          "ac_id": "P2-AC1",
+          "text": "最终文档至少包含“研究范围与方法”“装备清单总表”“分项资料”“来源核验矩阵”“局限与使用建议”五个一级章节。",
+          "status": "completed",
+          "evidence": [
+            "execution-log.md#phase-p2",
+            "test-report.md#final-verdict"
+          ]
+        },
+        {
+          "ac_id": "P2-AC2",
+          "text": "文档明确区分“已部署/已在真实环境测试”“临床使用/中心使用”“研究阶段/试验阶段”，不把研究性项目写成已普遍装备化结论。",
+          "status": "completed",
+          "evidence": [
+            "execution-log.md#phase-p2",
+            "test-report.md#final-verdict"
+          ]
+        },
+        {
+          "ac_id": "P2-AC3",
+          "text": "最终文档以 UTF-8 Markdown 形式保存到 [战场心理救援装备资料整理.md](D:\\ProjectPackage\\Dr.Ma\\doc\\战场心理救援装备资料整理.md)，并可在本地直接读取。",
+          "status": "completed",
+          "evidence": [
+            "execution-log.md#phase-p2",
+            "test-report.md#final-verdict"
+          ]
+        }
+      ],
+      "evidence": [
+        "execution-log.md#phase-p2"
+      ],
+      "notes": "- 已完成正式研究文档、结构检查与测试记录。",
+      "last_reviewed_at": "2026-04-07T20:39:10"
+    }
+  ],
+  "planner_review_status": "approved",
+  "test_status": "passed",
+  "blocking_prereqs": [],
+  "iteration_counts": {
+    "planner_revisions": 0,
+    "executor_loops": 2,
+    "test_loops": 1
+  },
+  "created_at": "2026-04-07T20:20:10",
+  "updated_at": "2026-04-07T20:40:27",
+  "branch": "master",
+  "baseline_revision": "994b8bc34efe0a95ca6e23d98e72f21ef7c2b780",
+  "workspace_root": "D:\\ProjectPackage\\Dr.Ma",
+  "tasks_root": "D:\\ProjectPackage\\Dr.Ma\\doc\\tasks",
+  "task_dir": "D:\\ProjectPackage\\Dr.Ma\\doc\\tasks\\task-78b0cb6077-20260407T202010",
+  "goal": "搜集外网战场心理救援装备资料，整理成带出处与出处核验说明的文档",
+  "artifacts": {
+    "prd": "D:\\ProjectPackage\\Dr.Ma\\doc\\tasks\\task-78b0cb6077-20260407T202010\\prd.md",
+    "test_plan": "D:\\ProjectPackage\\Dr.Ma\\doc\\tasks\\task-78b0cb6077-20260407T202010\\test-plan.md",
+    "task_state": "D:\\ProjectPackage\\Dr.Ma\\doc\\tasks\\task-78b0cb6077-20260407T202010\\task-state.json",
+    "execution_log": "D:\\ProjectPackage\\Dr.Ma\\doc\\tasks\\task-78b0cb6077-20260407T202010\\execution-log.md",
+    "test_report": "D:\\ProjectPackage\\Dr.Ma\\doc\\tasks\\task-78b0cb6077-20260407T202010\\test-report.md"
+  }
+}
