@@ -1,0 +1,209 @@
+{
+    "task_id":  "task-hololens2-markerless-head-registration-20260531",
+    "goal":  "Build a HoloLens 2 markerless outdoor head model registration V1 research prototype using BDD, strict TDD, and subagent-driven delivery.",
+    "status":  "blocked",
+    "current_stage":  "execution",
+    "planner_review_status":  "approved",
+    "plan_review_status":  "approved",
+    "blocking_prereqs":  [
+                             "Unity Editor with UWP/HoloLens 2 Build Support is missing",
+                             "Visual Studio 2022 / MSBuild ARM64 UWP tooling is missing",
+                             "CMake is missing",
+                             "Conda is missing or not on PATH",
+                             "Active Python runtime is not Python 3.9.16",
+                             "RegistrationService conda environment is not active",
+                             "Open3D Python package is missing",
+                             "OpenCV DNN head ROI detector model/config files are missing",
+                             "OpenCV LBF facemark model and head model landmark map are missing",
+                             "HoloLens 2 device IP/trust/Developer Mode/Research Mode information is missing",
+                             "Local prerequisite config is missing",
+                             "Local HoloLens depth calibration root/files are missing",
+                             "Head model asset and validated metadata are missing",
+                             "Real outdoor RGB/depth recording is missing",
+                             "Real HoloLens screenshot/recording media is missing"
+                         ],
+    "iteration_counts":  {
+                             "planner_revisions":  0,
+                             "plan_revisions":  0,
+                             "executor_loops":  0,
+                             "test_loops":  0
+                         },
+    "tasks":  [
+                  {
+                      "task_id":  "T0",
+                      "title":  "Prerequisite Gate",
+                      "status":  "completed",
+                      "dependency_ids":  [
+
+                                         ],
+                      "write_scope":  [
+                                          "apps/hololens2-head-registration/Verification",
+                                          "doc/tasks/task-hololens2-markerless-head-registration-20260531/execution-log.md",
+                                          "doc/tasks/task-hololens2-markerless-head-registration-20260531/test-report.md"
+                                      ],
+                      "acceptance_ids":  [
+                                             "AC-01",
+                                             "AC-02"
+                                         ],
+                      "owner_agent":  "main-supervisor",
+                      "last_outcome":  "M0 prerequisite gate implemented and tightened. It validates tools, required Python algorithm modules, Python 3.9.16 conda runtime, local config, upstream lock, Device Portal deployment settings, selected depth-mode local calibration files, OpenCV LBF facemark model path, head model landmark correspondence map, validated head model metadata, real outdoor recording manifest structure, required RGB/depth/pose/head_model backing files, and now manual TCP initial-pose source evidence. When registration.initial_pose_source=manual_tcp, M0 requires explicit manual_initial_pose_transport.listen_host, pc_host, pc_port, connect_timeout_s, receive_timeout_s, and max_payload_bytes; sender-only manual_initial_pose_transport config remains allowed unless manual_tcp is selected. Independent QA initially blocked this slice for missing doc evidence; code behavior passed. Current workstation still blocks on Unity, VS/UWP, CMake, Conda, Python 3.9.16 active conda runtime, Open3D, local config, Device Portal password environment/config, local HoloLens calibration root/files, real LBF facemark/model-map files, real head model metadata, and real outdoor recording data."
+                  },
+                  {
+                      "task_id":  "T1",
+                      "title":  "Delivery Artifacts",
+                      "status":  "completed",
+                      "dependency_ids":  [
+
+                                         ],
+                      "write_scope":  [
+                                          "doc/tasks/task-hololens2-markerless-head-registration-20260531"
+                                      ],
+                      "acceptance_ids":  [
+                                             "AC-02",
+                                             "AC-12"
+                                         ],
+                      "owner_agent":  "main-supervisor",
+                      "last_outcome":  "Required supervised delivery artifacts created and mapped to acceptance criteria."
+                  },
+                  {
+                      "task_id":  "T2",
+                      "title":  "Upstream Vendor Baseline",
+                      "status":  "completed",
+                      "dependency_ids":  [
+                                             "T0"
+                                         ],
+                      "write_scope":  [
+                                          "apps/hololens2-head-registration"
+                                      ],
+                      "acceptance_ids":  [
+                                             "AC-03",
+                                             "AC-13"
+                                         ],
+                      "owner_agent":  "future-upstream-worker",
+                      "last_outcome":  "Local HL2SS-Depth-Registration checkout exists at external/HL2SS-Depth-Registration and matches locked commit 92d435a2f966c28cd6e46be6e773f52685e3f297."
+                  },
+                  {
+                      "task_id":  "T3",
+                      "title":  "Shared Contracts",
+                      "status":  "completed",
+                      "dependency_ids":  [
+                                             "T1"
+                                         ],
+                      "write_scope":  [
+                                          "apps/hololens2-head-registration/SharedContracts"
+                                      ],
+                      "acceptance_ids":  [
+                                             "AC-07",
+                                             "AC-08",
+                                             "AC-10"
+                                         ],
+                      "owner_agent":  "main-supervisor",
+                      "last_outcome":  "Shared contracts implemented and tested: frame packet, depth frame, pose, quality metrics, failure state, transform record, registration result, W_PC/W_HL frame guard, and UnityDisplayMessage overlay envelope. Unity overlay payloads require composed MODEL to W_HL DISPLAY transforms, while PC registration control output remains MODEL to W_PC CONTROL. Regression hardening rejects Python boolean values in every QualityMetrics field, every matrix4x4 value, and all frame/pose/transform/failure/Unity wire timestamp and sequence fields as invalid evidence before Unity payloads can pass validation. Unity wire finite gate rejects non-numeric, non-finite, or non-integer count quality evidence for non-registered Warning/Paused/Fault results before Unity serialization, while still allowing finite low-quality failure-state metrics. The latest Unity wire timestamp Int64 gate preserves epoch-millisecond timestamp values larger than Int32.MaxValue for registered transform and non-registered failure payloads, rejects boolean timestamp evidence before JSON output, and has independent QA approval. Focused UnityClient source/SharedContracts/Unity transport tests pass 56 cases, related Unity transport/session/display/field workflow regression passes 149 cases, scoped production audit has no matches, full Verification discovery passes 349 tests, and independent QA passed the Unity Wire Timestamp Int64 Gate review with no blocking findings."
+                  },
+                  {
+                      "task_id":  "T4",
+                      "title":  "PC Stream Integration",
+                      "status":  "blocked",
+                      "dependency_ids":  [
+                                             "T2",
+                                             "T3"
+                                         ],
+                      "write_scope":  [
+                                          "apps/hololens2-head-registration/RegistrationService"
+                                      ],
+                      "acceptance_ids":  [
+                                             "AC-03"
+                                         ],
+                      "owner_agent":  "future-pc-integration-worker",
+                      "last_outcome":  "Fail-fast startup skeleton, PC-to-Unity TCP sender boundary, stream metrics recorder, HL2SS stream configuration/lifecycle/polling boundaries, local HL2SS depth calibration evidence boundary, FieldSession runtime assembly from explicit prerequisite config, PC FieldSession command entry, connected multi-frame runner, command-level report/media export, PC manual initial-pose TCP receive orchestration, and manual TCP prereq early gate are implemented. ManualInitialPoseTcpReceiver receives one newline-delimited UTF-8 JSON record from Unity and rejects malformed/oversized/unterminated/non-UTF-8 payloads. M0 now rejects unknown initial_pose_source and invalid manual_tcp receiver config before FieldSession assembly loads HL2SS modules or 3D CV calibration boundaries. Focused prereq/assembly tests pass 35 cases, related regression passes 103 cases, full Verification discovery passes 383 tests, scoped production audit and default-value audit have no matches. Live RGB/depth/pose frame reading, live Unity-to-PC send/receive proof, and real multi-frame field execution remain blocked by missing HoloLens 2 device config, Unity/UWP runtime, target Python 3.9.16 conda runtime, local calibration files, detector/facemark/model-map files, Open3D, and real validated recording data."
+                  },
+                  {
+                      "task_id":  "T5",
+                      "title":  "Head ROI and Point Cloud",
+                      "status":  "pending",
+                      "dependency_ids":  [
+                                             "T3",
+                                             "T4"
+                                         ],
+                      "write_scope":  [
+                                          "apps/hololens2-head-registration/RegistrationService"
+                                      ],
+                      "acceptance_ids":  [
+                                             "AC-04",
+                                             "AC-05"
+                                         ],
+                      "owner_agent":  "future-cv-worker",
+                      "last_outcome":  "Markerless head ROI gate, OpenCV DNN RGB head ROI detector boundary, production OpenCV LBF markerless landmark provider boundary, observed head point-cloud builder, depth ROI to meter-scale point-cloud converter, head model asset metadata gate, head model landmark correspondence map gate, head model geometry extraction gate, and Unity head-model import gate implemented and tested. The detector boundary converts explicit OpenCV DNN face detections on real BGR PV frames into markerless head ROI evidence and rejects missing detections, missing DNN nets, low or non-normalized confidence, invalid coordinates, invalid frames, missing detector model/config files, and invalid detector suffixes through M0. The landmark provider boundary builds `MarkerlessLandmarkEvidence` from accepted markerless ROI, OpenCV LBF facemark output, and local `MODEL` meter-scale landmark correspondences; it rejects missing facemark/model-map files, invalid map metadata, mismatched `opencv_lbf_68` source, duplicate or collinear model geometry, bbox-only ROI evidence, failed facemark fit, out-of-bounds PV image points, missing ROI detector, and any default detector substitution before PnP. M0 now also verifies OpenCV LBF facemark model loadability. The observed head point-cloud builder connects accepted RGB ROI evidence to aligned meter-scale depth ROI point-cloud generation and rejects RGB/depth dimension mismatch before detector execution or ROI coordinate application. The ROI and point-cloud gates now reject boolean or non-normalized confidence, boolean depth values, and boolean `min_points` evidence. Independent QA for the T5 observed head point-cloud slice found and fixed a test gap by adding alignment-before-detector order coverage; focused observed tests now pass 4 cases and full Verification passes 139 tests. Independent QA for the T5 detector boundary found and fixed missing DNN net error handling, boolean confidence acceptance, and missing detector suffix coverage. Independent QA markerless landmark provider review found and fixed M0 facemark loadability, correspondence source, degenerate geometry, and ROI semantic gaps. Independent QA second pass accepted explicit ROI category evidence, independent QA accepted the head model metadata gate after the missing metadata semantic failure fix, and independent QA second pass accepted head model geometry extraction after PLY/min_vertices fixes. The head model gate now requires a real `.obj/.ply/.stl` asset with matching JSON metadata for `unit=m`, `orientation=RAS/LPS`, `coordinate_frame=MODEL`, and `scale_to_m=1.0`, then extracts meter-scale MODEL vertices for registration evidence. Geometry extraction now rejects non-ASCII PLY headers and bool `min_vertices` inputs. Unity head-model import now accepts only validated meter-scale OBJ assets, rewrites metadata to point to the imported Unity asset while preserving source evidence, revalidates the copied metadata, rejects unsafe Unity asset paths including Windows `:` paths, and fails on existing target collisions. Real HoloLens PV/depth frame input, explicit RGB-depth alignment evidence, real outdoor detector/landmark validation, local detector/facemark/model-map files, and real subject model asset remain blocked by missing device/config/data prerequisites."
+                  },
+                  {
+                      "task_id":  "T6",
+                      "title":  "Initial Pose and ICP",
+                      "status":  "pending",
+                      "dependency_ids":  [
+                                             "T5"
+                                         ],
+                      "write_scope":  [
+                                          "apps/hololens2-head-registration/RegistrationService"
+                                      ],
+                      "acceptance_ids":  [
+                                             "AC-06",
+                                             "AC-07",
+                                             "AC-08"
+                                         ],
+                      "owner_agent":  "future-registration-worker",
+                      "last_outcome":  "Initial pose evidence gate, explicit ManualCoarseAlignment input path, real OpenCV solvePnP computation boundary, production markerless landmark provider boundary, ICP quality evidence gate, Open3D point-to-plane ICP execution boundary, automatic markerless registration pipeline boundary, manual coarse alignment audit evidence, PC live manual initial-pose TCP receive path, and manual_tcp prereq early gate are implemented and tested. FieldSession assembly can receive operator-captured ManualCoarseAlignment evidence over newline-delimited TCP only when registration.initial_pose_source=manual_tcp is explicit, while M0 now requires all manual_tcp receiver evidence before runtime boundaries load. Focused prereq/assembly tests pass 35 cases, related regression passes 103 cases, full Verification discovery passes 383 tests, scoped production audit and default-value audit have no matches. Real Open3D runtime execution, live facemark detector integration with HoloLens PV frames, real stream integration, Unity/HoloLens runtime manual alignment, and field validation remain blocked by missing prerequisites."
+                  },
+                  {
+                      "task_id":  "T7",
+                      "title":  "Unity HoloLens Client",
+                      "status":  "blocked",
+                      "dependency_ids":  [
+                                             "T3",
+                                             "T6"
+                                         ],
+                      "write_scope":  [
+                                          "apps/hololens2-head-registration/UnityClient"
+                                      ],
+                      "acceptance_ids":  [
+                                             "AC-09",
+                                             "AC-10"
+                                         ],
+                      "owner_agent":  "future-unity-worker",
+                      "last_outcome":  "PC-to-Unity display message contract, TCP sender, UnityClient receiver/listener/HUD/head-model loader, Unity manual coarse alignment controller, Unity manual pose operator panel/TCP sender, Unity project scaffold, Unity UWP build wrapper, MSBuild package wrapper, Device Portal deploy wrapper, field acceptance deployment gates, Unity scene artifact gate, Unity display timeout/fault gate, strict finite JSON wire gate, Unity wire timestamp Int64 gate, Device Portal package identity binding, and the matching PC-side manual initial-pose receive endpoint are implemented. Device Portal deploy now rejects installed package evidence whose PackageFullName is inconsistent with the requested PackageFamilyName or is only family-name-shaped before app launch, and field acceptance rejects injected HoloLens deploy evidence with the same mismatch before PC FieldSession execution. Independent QA first found the predicate too weak; after adding malformed same-family coverage, focused deploy/field-acceptance tests pass 64 cases, related regression passes 94 cases, full Verification discovery passes 387 tests, and scoped production audit has no matches. Unity compilation, PlayMode/manual UI invocation, real app install/start/process visibility, HoloLens display behavior, live Unity-to-PC socket proof, and real imported head-model asset remain blocked by missing Unity/UWP toolchain, HoloLens Device Portal access, and runtime field prerequisites."
+                  },
+                  {
+                      "task_id":  "T8",
+                      "title":  "Real Outdoor E2E Validation",
+                      "status":  "blocked",
+                      "dependency_ids":  [
+                                             "T6",
+                                             "T7"
+                                         ],
+                      "write_scope":  [
+                                          "apps/hololens2-head-registration/Verification",
+                                          "doc/tasks/task-hololens2-markerless-head-registration-20260531/test-report.md"
+                                      ],
+                      "acceptance_ids":  [
+                                             "AC-01",
+                                             "AC-02",
+                                             "AC-03",
+                                             "AC-04",
+                                             "AC-05",
+                                             "AC-06",
+                                             "AC-07",
+                                             "AC-08",
+                                             "AC-09",
+                                             "AC-10",
+                                             "AC-11",
+                                             "AC-12",
+                                             "AC-13",
+                                             "AC-14",
+                                             "AC-15",
+                                             "AC-16"
+                                         ],
+                      "owner_agent":  "future-e2e-field-tester",
+                      "last_outcome":  "Field-session evidence/report/media export, production FieldSession HL2SS input/display mapping, decoded/raw PV/depth payload handling, local calibration evidence, markerless landmark provider, runtime assembly, command entry, Unity build/package/deploy gates, Device Portal deploy evidence, Device Portal package identity binding, Unity scene artifact evidence, Unity display timeout/fault evidence, strict Unity wire evidence gates, manual coarse alignment audit evidence, explicit ManualCoarseAlignment input config path, Unity manual coarse alignment operator control/send boundary, PC manual initial-pose TCP receive orchestration, and manual_tcp prereq early gate are implemented. Device Portal deploy and field acceptance now reject PackageFamilyName/PackageFullName identity mismatches and family-name-shaped pseudo full names before app launch or PC FieldSession execution. Independent QA first found the predicate too weak; after adding malformed same-family coverage, focused deploy/field-acceptance tests pass 64 cases, related regression passes 94 cases, full Verification discovery passes 387 tests, and scoped production/default-success audit has no matches. Full E2E remains blocked until field equipment, Unity/UWP runtime, HoloLens Device Portal access/password env, built app package, real HoloLens process visibility, Unity PlayMode/HoloLens manual UI proof, live Unity-to-PC send/receive proof, real decoded/raw PV/depth payloads and local calibration files, Open3D target runtime, real detector/facemark/model-map files, real outdoor RGB/depth/pose manifest backing files, real HoloLens screenshot/recording media, and operator-driven field evidence are ready."
+                  }
+              ],
+    "updated_at":  "2026-06-02T00:00:00+08:00"
+}

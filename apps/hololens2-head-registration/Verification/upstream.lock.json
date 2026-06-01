@@ -1,0 +1,10 @@
+{
+  "repositories": [
+    {
+      "name": "HL2SS-Depth-Registration",
+      "url": "https://github.com/Enzo-Kerkhof/HL2SS-Depth-Registration.git",
+      "config_key": "upstream.hl2ss_depth_registration_path",
+      "expected_head": "92d435a2f966c28cd6e46be6e773f52685e3f297"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "hololens": {
+    "ip": "192.168.1.100",
+    "developer_mode": true,
+    "research_mode": true,
+    "certificate_trusted": true
+  },
+  "device_portal": {
+    "url": "https://192.168.1.100",
+    "username": "operator",
+    "password_env": "HL2_DEVICE_PORTAL_PASSWORD",
+    "package_family_name": "DrMa.MarkerlessHeadRegistration_abc",
+    "app_id": "App",
+    "process_image_name": "MarkerlessHeadRegistration.exe",
+    "install_poll_count": 20
+  },
+  "upstream": {
+    "hl2ss_depth_registration_path": "D:/ProjectPackage/Dr.Ma/external/HL2SS-Depth-Registration"
+  },
+  "calibration": {
+    "depth_root": "D:/ProjectPackage/Dr.Ma/data/hololens_calibration"
+  },
+  "streams": {
+    "depth_mode": "LONG_THROW",
+    "rgb_source": "PV",
+    "buffer_elements": 60,
+    "pv": {
+      "width": 1280,
+      "height": 720,
+      "framerate": 30,
+      "bitrate": 5000000,
+      "distortion_coefficients": [0.0, 0.0, 0.0, 0.0, 0.0]
+    },
+    "ahat_bitrate": 8000000,
+    "decoded_format": "bgr24"
+  },
+  "payloads": {
+    "pv_payload_mode": "DECODED",
+    "depth_payload_mode": "DECODED"
+  },
+  "detectors": {
+    "head_roi_model_path": "D:/ProjectPackage/Dr.Ma/data/detectors/res10_300x300_ssd_iter_140000.caffemodel",
+    "head_roi_config_path": "D:/ProjectPackage/Dr.Ma/data/detectors/deploy.prototxt",
+    "head_roi_detector_name": "opencv_dnn_face_head",
+    "input_width": 300,
+    "input_height": 300,
+    "scale_factor": 1.0,
+    "mean_bgr": [104.0, 177.0, 123.0],
+    "head_margin_ratio": 0.15
+  },
+  "landmarks": {
+    "provider": "opencv_lbf_68",
+    "facemark_model_path": "D:/ProjectPackage/Dr.Ma/data/detectors/lbfmodel.yaml"
+  },
+  "assets": {
+    "head_model_path": "D:/ProjectPackage/Dr.Ma/data/head_models/subject_head.ply",
+    "head_model_metadata_path": "D:/ProjectPackage/Dr.Ma/data/head_models/subject_head.metadata.json",
+    "head_model_landmark_map_path": "D:/ProjectPackage/Dr.Ma/data/head_models/subject_head_landmarks.json",
+    "head_model_unit": "m",
+    "head_model_orientation": "RAS"
+  },
+  "registration": {
+    "transform_age_ms": 300,
+    "consecutive_pass_frames": 3,
+    "min_depth_points": 1500,
+    "min_model_vertices": 1500,
+    "max_correspondence_distance_m": 0.05,
+    "max_iteration": 40
+  },
+  "unity": {
+    "host": "192.168.1.101",
+    "port": 9001,
+    "connect_timeout_s": 0.5
+  },
+  "manual_initial_pose_transport": {
+    "listen_host": "0.0.0.0",
+    "pc_host": "192.168.1.10",
+    "pc_port": 38110,
+    "connect_timeout_s": 0.5,
+    "receive_timeout_s": 30.0,
+    "max_payload_bytes": 8192
+  },
+  "display": {
+    "w_pc_to_w_hl_matrix4x4": [
+      [1.0, 0.0, 0.0, 0.0],
+      [0.0, 1.0, 0.0, 0.0],
+      [0.0, 0.0, 1.0, 0.0],
+      [0.0, 0.0, 0.0, 1.0]
+    ]
+  },
+  "session": {
+    "session_id": "outdoor-001",
+    "output_dir": "D:/ProjectPackage/Dr.Ma/data/hololens_sessions/outdoor-001",
+    "started_at": "2026-06-01T08:00:00+08:00"
+  },
+  "test_data": {
+    "outdoor_recording_manifest": "D:/ProjectPackage/Dr.Ma/data/hololens_recordings/outdoor_session_manifest.json"
+  }
+}
